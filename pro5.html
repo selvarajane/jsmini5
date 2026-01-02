@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title> JS Mini Projects - Day 5</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="pro5.css">
+</head>
+<body>
+
+  <h1>JS Mini Projects – Day 5</h1>
+
+  <!-- STUDENT GRADE -->
+  <section class="card">
+    <h2>Student Grade Calculator</h2>
+    <input type="number" id="m1" placeholder="Subject 1">
+    <input type="number" id="m2" placeholder="Subject 2">
+    <input type="number" id="m3" placeholder="Subject 3">
+    <input type="number" id="m4" placeholder="Subject 4">
+    <button onclick="calculateGrade()">Calculate</button>
+    <p id="gradeResult"></p>
+  </section>
+
+  <!-- GROCERY LIST -->
+  <section class="card">
+    <h2>Grocery Shopping List</h2>
+    <input type="text" id="itemInput" placeholder="Enter item">
+    <button onclick="addItem()">Add</button>
+    <ul id="itemList"></ul>
+  </section>
+
+  <!-- TIP CALCULATOR -->
+  <section class="card">
+    <h2>Tip Calculator</h2>
+    <input type="number" id="bill" placeholder="Bill Amount">
+    <input type="number" id="tip" placeholder="Tip %">
+    <button onclick="calculateTip()">Calculate</button>
+    <p id="tipResult"></p>
+  </section>
+
+  <!-- TODO LIST -->
+  <section class="card">
+    <h2>To-Do List</h2>
+    <input type="text" id="taskInput" placeholder="Enter task">
+    <button onclick="addTask()">Add Task</button>
+    <ul id="taskList"></ul>
+  </section>
+
+  <!-- BILL SPLIT -->
+  <section class="card">
+    <h2>Bill Splitting</h2>
+    <input type="number" id="totalBill" placeholder="Total Bill">
+    <input type="number" id="people" placeholder="No. of People">
+    <button onclick="splitBill()">Split</button>
+    <p id="splitResult"></p>
+  </section>
+
+  <script src="pro5.js"></script>
+</body>
+</html>
